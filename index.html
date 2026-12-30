@@ -130,6 +130,28 @@
     margin:0 0 18px; color:var(--text);
     font-size:clamp(2.3rem,6.4vw,3.7rem); line-height:1.04; letter-spacing:-.035em; font-weight:680
   }
+
+  .hero-top{display:flex; align-items:flex-start; justify-content:space-between; gap:32px}
+  .hero-top > div:first-child{min-width:0}
+  .avatar{
+    position:relative; flex:0 0 auto; width:124px; height:124px; border-radius:50%;
+    background:linear-gradient(150deg, rgba(94,234,212,.18), rgba(167,139,250,.18));
+    border:1px solid rgba(94,234,212,.3); display:grid; place-items:center; overflow:hidden;
+    box-shadow:0 12px 40px -18px rgba(94,234,212,.55)
+  }
+  .avatar .monogram{
+    font:700 34px/1 ui-monospace,SFMono-Regular,Menlo,monospace;
+    letter-spacing:.02em; color:var(--accent)
+  }
+  .avatar img{
+    position:absolute; inset:0; width:100%; height:100%; object-fit:cover; border-radius:50%;
+    filter:saturate(1.02) contrast(1.03)
+  }
+  @media(max-width:620px){
+    .hero-top{flex-direction:column-reverse; align-items:flex-start; gap:22px}
+    .avatar{width:88px; height:88px}
+    .avatar .monogram{font-size:24px}
+  }
   .lede{
     margin:0 0 10px; max-width:44ch;
     font-size:clamp(1.12rem,2.4vw,1.42rem); line-height:1.45; letter-spacing:-.012em; color:var(--text); font-weight:520
@@ -239,6 +261,12 @@
   .mini:hover{border-color:#2b3542; background:var(--surface-2)}
   .mini h3{margin:0; color:var(--text); font-size:1rem; letter-spacing:-.012em; font-weight:620}
   .mini p{margin:0; font-size:.885rem; line-height:1.6; color:var(--muted)}
+  .mini p em{font-style:normal; color:#c4b5fd}
+  .mini p code{
+    font:500 .88em/1 ui-monospace,SFMono-Regular,Menlo,monospace;
+    background:rgba(255,255,255,.05); border:1px solid var(--line-soft);
+    border-radius:4px; padding:1px 4px; color:#9df3e4
+  }
   .mini .links{margin-top:auto; padding-top:4px; gap:6px}
   .mini .links a{padding:5px 10px; font-size:.78rem; border-radius:7px}
 
@@ -335,17 +363,26 @@
       <a href="#community">Community</a>
       <a href="#credentials">Credentials</a>
       <a href="#contact">Contact</a>
+      <a href="Abhinav_Shukla_AI_Engineering_Intern_Resume.pdf" download>Résumé</a>
     </nav>
   </div>
 </div>
 
 <header class="hero" id="top">
   <div class="wrap">
-    <p class="status"><span class="dot" aria-hidden="true"></span> Open to remote internships &amp; freelance work</p>
+    <p class="status"><span class="dot" aria-hidden="true"></span> Open to 2027 AI engineering internships</p>
 
-    <h1>Abhinav Shukla</h1>
-
-    <p class="lede">I build agentic AI systems — and <em>the backends that keep them honest</em>.</p>
+    <div class="hero-top">
+      <div>
+        <h1>Abhinav Shukla</h1>
+        <p class="lede">I build agentic AI systems — and <em>the backends that keep them honest</em>.</p>
+      </div>
+      <div class="avatar">
+        <span class="monogram" aria-hidden="true">AS</span>
+        <img src="profile.jpg" alt="Abhinav Shukla" width="124" height="124"
+             onerror="this.remove()">
+      </div>
+    </div>
 
     <p class="sub">
       Second-year computer science student in Kanpur, India. I ship Python and TypeScript: MCP servers,
@@ -358,13 +395,13 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
         Email me
       </a>
+      <a class="btn" href="Abhinav_Shukla_AI_Engineering_Intern_Resume.pdf" download>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+        Download résumé
+      </a>
       <a class="btn" href="#work">
         View selected work
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
-      </a>
-      <a class="btn" href="https://github.com/abhinavshukla152005-beep" target="_blank" rel="noopener noreferrer">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17 4.8 18 5.1 18 5.1c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
-        GitHub
       </a>
     </div>
 
@@ -616,8 +653,8 @@
         </article>
 
         <article class="mini">
-          <h3>codegeist-decision-mcp</h3>
-          <p>Five read-only Forge MCP tools that answer <em>why</em> a Jira decision was made, with permalinks back to the thread.</p>
+          <h3>Decision Keeper</h3>
+          <p>Five read-only Forge MCP tools that answer <em>why</em> a Jira issue changed, citing the comments, authors and dates behind each answer. Every call is scoped through <code>api.asUser()</code> so it inherits the caller's permissions — no write path, no stored customer data — with 17 tests over JQL escaping, owner ranking and blocker grouping.</p>
           <div class="links">
             <a href="https://github.com/abhinavshukla152005-beep/codegeist-decision-mcp" target="_blank" rel="noopener noreferrer">Code</a>
           </div>
@@ -764,7 +801,7 @@
       <p class="eyebrow"><span class="n">07</span> Stack</p>
       <h2>Tools I reach for</h2>
       <ul class="tags">
-        <li>Python</li><li>TypeScript</li><li>JavaScript</li><li>Node.js</li><li>Express</li><li>FastAPI</li>
+        <li>Python</li><li>TypeScript</li><li>JavaScript</li><li>Java</li><li>Node.js</li><li>Express</li><li>FastAPI</li>
         <li>REST APIs</li><li>PostgreSQL</li><li>MySQL</li><li>Supabase</li><li>SQL</li>
         <li>LLM APIs</li><li>Google ADK</li><li>Gemini</li><li>MCP</li><li>Agent tool-calling</li>
         <li>Scikit-learn</li><li>Pandas</li><li>Tableau</li><li>Excel</li><li>Streamlit</li>
@@ -788,6 +825,7 @@
           abhinavshukla152005@gmail.com
         </a>
         <div class="cta" style="margin:28px 0 0">
+          <a class="btn" href="Abhinav_Shukla_AI_Engineering_Intern_Resume.pdf" download>Download résumé</a>
           <a class="btn" href="https://www.linkedin.com/in/abhinav-shukla-957173278/" target="_blank" rel="noopener noreferrer">Message on LinkedIn</a>
           <a class="btn" href="https://github.com/abhinavshukla152005-beep" target="_blank" rel="noopener noreferrer">Browse GitHub</a>
         </div>
